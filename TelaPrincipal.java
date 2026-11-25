@@ -50,6 +50,9 @@ public class TelaPrincipal extends javax.swing.JFrame {
         listaPacientes.add(new Pacientes(44433322211L, "Eduardo Elias", 502));
 
     
+        // Funcionários iniciais
+        listaFuncionarios.add(new Medicos(11122233344L, "Dra. Samih de Oliveira", 1002, 123));
+        listaFuncionarios.add(new Enfermeiros(55667788L, "Enf. Luiz Antonio Lima", 1001, 4567));
 
     }
     

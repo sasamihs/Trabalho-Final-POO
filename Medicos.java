@@ -16,8 +16,10 @@ public class Medicos extends Funcionarios {
 
     //método
     @Override
-    void ficha(){
-        System.out.println("Código: " + getCodFuncionario() + " | Nome: " + getNome() + " | CPF: " + getCpf() + " | CRM: " + getCRM());
+    Object ficha(){
+        Object salvaFicha = new Object[]{"Médico", getCodFuncionario(), getNome(), getCpf(), getCRM()};
+
+        return salvaFicha;
     }
 }
 

@@ -13,5 +13,5 @@ abstract class Funcionarios extends Pessoas {
         this.codFuncionario=codFuncionario;
     }
     // Métodos
-    abstract void ficha();
+    abstract Object ficha();
 }

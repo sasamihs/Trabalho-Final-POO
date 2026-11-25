@@ -16,7 +16,8 @@ public class Enfermeiros extends Funcionarios {
 
     //método
     @Override
-    void ficha(){
-        System.out.println("Código: " + getCodFuncionario() + " | Nome: " + getNome() + " | CPF: " + getCpf() + " | COREM: " + getCOREM());
+    Object ficha(){
+        Object salvaFicha = new Object[]{"Enfermeiro", getCodFuncionario(), getNome(), getCpf(), getCOREM()};
+        return salvaFicha;
     }
 }

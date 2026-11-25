@@ -26,24 +26,8 @@ public class TelaMedicos extends javax.swing.JDialog {
         modelo.setColumnIdentifiers(new Object[]{"Cargo", "Código", "Nome", "CPF", "Registro (CRM/COREM)"});
         modelo.setRowCount(0);
 
-        for (Medicos m : TelaPrincipal.listaMedicos) {
-            modelo.addRow(new Object[]{
-                "Médico",
-                m.getCodFuncionario(),
-                m.getNome(),
-                m.getCpf(),
-                m.getCRM()
-            });
-        }
-
-        for (Enfermeiros e : TelaPrincipal.listaEnfermeiros) {
-            modelo.addRow(new Object[]{
-                "Enfermeiro",
-                e.getCodFuncionario(),
-                e.getNome(),
-                e.getCpf(),
-                e.getCOREM()
-            });
+        for (Funcionarios f : TelaPrincipal.listaMedicos) {
+            modelo.addRow((Object[]) f.ficha());//Polimorfismo, chama a ficha do objeto especifíco. (Object[]) é um casting
         }
     }
     
